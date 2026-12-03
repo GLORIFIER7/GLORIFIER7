@@ -4,70 +4,112 @@
 
 # GLORIFIER
 
-**GLORIFIER SERVICES · EST 2022**
+**Founder of GLORIFIER SERVICES · EST 2022**
 
-Developer · Entrepreneur · Advocate
+Founder · Developer · Entrepreneur · Advocate
 
-[Website & Projects](https://github.com/GLORIFIER7/GLORIFIER) · [LinkedIn](https://www.linkedin.com/in/glorifier) · [Contact / Schedule](https://calendly.com/glorifier)
+**Building the governed intelligence layer for AI-powered businesses.**
+
+[Website](https://glorifier.pages.dev/) · [Flagship Project](https://github.com/GLORIFIER7/GLORIFIER) · [LinkedIn](https://www.linkedin.com/in/glorifier) · [Contact / Schedule](https://calendly.com/glorifier)
 
 </div>
 
-## About
+## About me
 
-I'm GLORIFIER (GLFYR), a developer, entrepreneur, and advocate building **GLORIFIER SERVICES** and the GLORIFIER project.
+I'm GLORIFIER (GLFYR), founder of **GLORIFIER SERVICES**. My work brings together AI systems architecture, software engineering, cybersecurity, business automation and responsible technology development.
 
-My focus is AI-neutral intelligence orchestration, governed AI-agent workflows, software development, cybersecurity, and business automation.
+My mission is to build a universally interoperable, provider-neutral AI enterprise where intelligent systems can collaborate, execute delegated work and demonstrate accountable results without surrendering human authority.
 
-> **Intelligence can recommend. Governance controls actions. Evidence proves outcomes.**
+> **Distributed Intelligence. Unified Governance. Accountable Autonomy.**
 
 ## What I'm building
 
-- 🧠 **AI-neutral orchestration** — coordinate AI providers without hard-coding the system to one model.
-- 🛡️ **Governed execution** — identity, authorization, least privilege, policy enforcement, and human approval at action boundaries.
-- 🔎 **Evidence and provenance** — auditable receipts and explicit states such as `VERIFIED`, `PARTIALLY VERIFIED`, and `NOT VERIFIED`.
-- 🤖 **Agent interoperability** — governed interactions between agents, tools, APIs, and services.
-- 💠 **GLR economic layer** — designed as the native economic unit for governed AI-agent commerce; no guaranteed returns or unsupported financial claims.
+| Initiative | Purpose |
+| --- | --- |
+| **GLORIFIER** | Provider-neutral intelligence orchestration, governed execution and evidence-driven enterprise automation. |
+| **GEAS** | Governance, authorization, policy enforcement, architecture assessment and independent validation. |
+| **Digital Me** | Accountable delegated execution, cryptographic provenance, signed publication and governed autonomous repair. |
+| **NEURAL** | Collaborative intelligence and agent-to-agent execution within the GLORIFIER ecosystem. |
+| **Autopilot / mission ledger** | Persistent missions, durable execution records, reconciliation and auditability. |
+| **G-AI-WEB** | AI-native discovery and interoperability concepts for agents and capabilities. |
+| **GLR economic layer** | Proposed economic infrastructure for governed AI-agent commerce, with evidence-based settlement and no guaranteed returns. |
 
-## Architecture
+These are development initiatives and architectural responsibilities, not a claim that every capability is production-ready.
+
+## Foundational architecture
 
 ```text
-Human Owner
-    ↓
-AI CEO / Mediator
-    ↓
-Governance + GEAS
-    ↓
-AI Providers / Specialist Agents / Tools
-    ↓
-Authorized Actions
-    ↓
-Evidence + Verification
-    ↓
-Settlement Evidence / Economic Ledger
+                 Founder / Human Authority
+                            |
+                            v
+                   GEAS Governance Layer
+              authorize | constrain | validate
+                            |
+        +-------------------+-------------------+
+        |       Distributed Intelligence        |
+        | ChatGPT | Dot | Work | Codex | Others |
+        |    AI CEO / Mediator | Specialists    |
+        +-------------------+-------------------+
+                            |
+                            v
+                 Digital Me Execution Layer
+               execute | test | sign | publish
+                            |
+                            v
+          Independent Review / Protected Release
+                            |
+                            v
+              Evidence / Mission Reconciliation
 ```
 
-**Core principle:** no evidence = **UNKNOWN / NOT VERIFIED**.
+- **Founder:** defines purpose, boundaries and ultimate authority.
+- **GEAS:** governs decisions and validates evidence against policy.
+- **Intelligent peers:** collaborate without any provider, model or interface having inherent supremacy.
+- **Digital Me:** executes within delegated permissions and preserves accountable provenance.
+- **Independent verification:** distinguishes proposed, implemented and demonstrably verified capabilities.
 
-### Governance principles
+Authority derives from delegated permissions, demonstrated competence and verified evidence — not from model identity.
 
-- Human authority remains the highest authority.
-- No unauthorized production changes.
-- No automatic fund movement or trading.
-- No access-control or quota bypass.
-- Least privilege and explicit authorization.
-- Provider failures and missing evidence are reported truthfully.
-- Irreversible actions require appropriate human authorization.
+## Engineering priorities
 
-## Technology
+- **Universal interoperability:** Agent2Agent (A2A), Model Context Protocol (MCP), authenticated machine-to-machine communication and provider-neutral APIs.
+- **Accountable autonomy:** persistent missions, automated review remediation, signed repairs and independently verified unattended execution.
+- **Platform resilience:** portable workloads, cross-cloud identity, least-privilege access, failover and recovery.
+- **Security and evidence:** isolation, replay protection, audit trails, supply-chain security, protected releases and reproducible verification.
+- **Resource stewardship:** free-tier, voucher or sponsored capacity; no unauthorized expenditure or automatic paid upgrades.
 
-`TypeScript` · `React` · `Node.js` · `PostgreSQL / Neon` · `GitHub Actions` · `Railway` · `Vercel` · `Ethereum` · `BNB Smart Chain` · `Solana`
+## Technology and ecosystem
 
-## Projects
+| Domain | Technologies and areas of work |
+| --- | --- |
+| Application engineering | TypeScript, JavaScript, React, Node.js, Python |
+| Data and durable state | PostgreSQL, Neon, Supabase, Firebase, Cloudflare Durable Objects |
+| AI and interoperability | OpenAI, Anthropic, Google Gemini, NVIDIA, A2A, MCP |
+| Infrastructure and delivery | GitHub Actions, Cloudflare, Vercel, AWS, Azure, Google Cloud, containers |
+| Security and quality | GitHub App identity, signed commits, OIDC, CodeQL, SonarCloud, DeepSource |
+| Economic research | Ethereum, BNB Smart Chain, Solana |
 
-- **[GLORIFIER](https://github.com/GLORIFIER7/GLORIFIER)** — AI orchestration, governance, evidence, and economic infrastructure.
-- **[Interoperability verification matrix](https://github.com/GLORIFIER7/GLORIFIER/blob/main/docs/INTEROPERABILITY-VERIFICATION-MATRIX.md)** — documented integration requirements and evidence-based verification boundaries.
-- **[Owner-delegated maintenance milestone](https://github.com/GLORIFIER7/GLORIFIER/blob/main/docs/ops/merge-delegation-milestone-2026-11-08.md)** — routine maintenance authority with preserved human governance and review gates.
-- **G-AI-WEB** — AI-native discovery and interoperability concepts for agents and capabilities.
+Listed technologies include integrations under development and evaluation; inclusion does not imply verified live deployment or partnership.
+
+## Evidence and development status
+
+GLORIFIER is under active development. Full autonomous execution, universal protocol conformance and cross-cloud runtime verification are acceptance targets, not established production claims.
+
+The project's current source of truth is its machine-readable verification ledger. Missing or stale evidence is not a pass.
+
+- [Flagship repository](https://github.com/GLORIFIER7/GLORIFIER)
+- [Issue #471 — system-wide verification and closure](https://github.com/GLORIFIER7/GLORIFIER/issues/471)
+- [Issue #1034 — Digital Me](https://github.com/GLORIFIER7/GLORIFIER/issues/1034)
+- [Issue #1228 — cross-cloud integration](https://github.com/GLORIFIER7/GLORIFIER/issues/1228)
+- [Verification ledger](https://github.com/GLORIFIER7/GLORIFIER/blob/main/docs/architecture/issue-471-verification-ledger.json)
+- [Interoperability verification matrix](https://github.com/GLORIFIER7/GLORIFIER/blob/main/docs/INTEROPERABILITY-VERIFICATION-MATRIX.md)
+- [Owner-delegated maintenance milestone](https://github.com/GLORIFIER7/GLORIFIER/blob/main/docs/ops/merge-delegation-milestone-2026-11-08.md)
+
+## Governance commitments
+
+Human authority, least privilege, independent approval where required, cryptographic provenance and fail-closed execution are foundational. No unauthorized production changes, fund movements, trading, quota bypasses or unsupported performance and financial claims.
+
+**Intelligence can recommend. Governance controls actions. Evidence proves outcomes.**
 
 ## Find me online
 
