@@ -31,6 +31,18 @@ My mission is to build a universally interoperable, provider-neutral AI enterpri
 
 The SDKs are early client libraries for the GLORIFIER Neural API. They do not include a hosted service, and installing one does not show that the API is live.
 
+## SDK FAQ
+
+**[How should the SDK support multiple AI providers?](https://github.com/GLORIFIER7/GLORIFIER7/discussions/9#discussioncomment-20842580)**
+
+The Python and JavaScript SDKs share a [task format](https://github.com/GLORIFIER7/GLORIFIER/blob/8a4babcbcaca90f6f0113dd78a9f1b1ce681005f/docs/architecture/openapi/glorifier-neural-adapter.openapi.json#L517-L547) with no provider or model field. I’d keep that interface and use a server-side adapter for each provider. If a provider changes how it authenticates requests, only its adapter needs to change.
+
+**[How should the SDK handle permissions for AI agent workflows?](https://github.com/GLORIFIER7/GLORIFIER7/discussions/10#discussioncomment-20842595)**
+
+An agent that can read a release checklist still needs separate permission to deploy. GLORIFIER’s [capability policy](https://github.com/GLORIFIER7/GLORIFIER/blob/8a4babcbcaca90f6f0113dd78a9f1b1ce681005f/src/lib/capability-authorization.ts#L10-L78) requires human approval for `deploy.production`. Bind each approval to the exact repository, commit SHA, and target environment. If any of these change, invalidate the approval and require fresh human approval before deployment.
+
+Questions from [Zernaeus](https://github.com/zernaeus) · [Ask an SDK question](https://github.com/GLORIFIER7/GLORIFIER7/discussions/new?category=q-a)
+
 ## What I'm building
 
 | Initiative | Purpose |
