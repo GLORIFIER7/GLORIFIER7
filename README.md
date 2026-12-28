@@ -35,7 +35,7 @@ The SDKs are early client libraries for the GLORIFIER Neural API. They do not in
 
 | Initiative | Purpose |
 | --- | --- |
-| **GLORIFIER** | Provider-neutral intelligence orchestration, governed execution and evidence-driven enterprise automation. |
+| **[GLORIFIER](https://github.com/GLORIFIER7/GLORIFIER)** | Provider-neutral intelligence orchestration, governed execution and evidence-driven enterprise automation. |
 | **GEAS** | Governance, authorization, policy enforcement, architecture assessment and independent validation. |
 | **Digital Me** | Accountable delegated execution, cryptographic provenance, signed publication and governed autonomous repair. |
 | **NEURAL** | A separate Python and FastAPI service that runs tasks for GLORIFIER, which stays in control. AI model calls are off by default. |
