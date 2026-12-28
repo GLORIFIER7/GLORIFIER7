@@ -10,7 +10,7 @@ Founder · Developer · Entrepreneur · Advocate
 
 **Building the governed intelligence layer for AI-powered businesses.**
 
-[Website](https://glorifier.pages.dev/) · [Flagship Project](https://github.com/GLORIFIER7/GLORIFIER) · [LinkedIn](https://www.linkedin.com/in/glorifier) · [Contact / Schedule](https://calendly.com/glorifier)
+[Website](https://glorifier.pages.dev/) · [Flagship Project](https://github.com/GLORIFIER7/GLORIFIER) · [Store](https://glorifier.pages.dev/store/) · [LinkedIn](https://www.linkedin.com/in/glorifier) · [Contact / Schedule](https://calendly.com/glorifier)
 
 </div>
 
@@ -22,6 +22,15 @@ My mission is to build a universally interoperable, provider-neutral AI enterpri
 
 > **Distributed Intelligence. Unified Governance. Accountable Autonomy.**
 
+## Available now
+
+- **[GitHub Actions starter kit](https://glorifier.pages.dev/store/):** CodeQL, npm audit, actionlint and Dependabot settings for JavaScript and TypeScript projects. It is a paid download, and buying it helps pay for this project.
+- **[Python SDK](https://pypi.org/project/glorifier-neural-client/):** `pip install glorifier-neural-client` ([release notes](https://github.com/GLORIFIER7/GLORIFIER/releases/tag/python-sdk-v0.1.0))
+- **[JavaScript and TypeScript SDK](https://www.npmjs.com/package/@glorifier7/neural-sdk):** `npm install @glorifier7/neural-sdk`
+- **[Docker image](https://hub.docker.com/r/glorifier/glorifier):** the GLORIFIER app, built from the flagship repository after its checks and a security scan pass.
+
+The SDKs are early client libraries for the GLORIFIER Neural API. They do not include a hosted service, and installing one does not show that the API is live.
+
 ## What I'm building
 
 | Initiative | Purpose |
@@ -29,7 +38,7 @@ My mission is to build a universally interoperable, provider-neutral AI enterpri
 | **GLORIFIER** | Provider-neutral intelligence orchestration, governed execution and evidence-driven enterprise automation. |
 | **GEAS** | Governance, authorization, policy enforcement, architecture assessment and independent validation. |
 | **Digital Me** | Accountable delegated execution, cryptographic provenance, signed publication and governed autonomous repair. |
-| **NEURAL** | Collaborative intelligence and agent-to-agent execution within the GLORIFIER ecosystem. |
+| **NEURAL** | A separate Python and FastAPI service that runs tasks for GLORIFIER, which stays in control. AI model calls are off by default. |
 | **Autopilot / mission ledger** | Persistent missions, durable execution records, reconciliation and auditability. |
 | **G-AI-WEB** | AI-native discovery and interoperability concepts for agents and capabilities. |
 | **GLR economic layer** | Proposed economic infrastructure for governed AI-agent commerce, with evidence-based settlement and no guaranteed returns. |
@@ -39,31 +48,34 @@ These are development initiatives and architectural responsibilities, not a clai
 ## Foundational architecture
 
 ```text
-                 Founder / Human Authority
-                            |
-                            v
-                   GEAS Governance Layer
-              authorize | constrain | validate
-                            |
-        +-------------------+-------------------+
-        |       Distributed Intelligence        |
-        | ChatGPT | Dot | Work | Codex | Others |
-        |    AI CEO / Mediator | Specialists    |
-        +-------------------+-------------------+
-                            |
-                            v
-                 Digital Me Execution Layer
-               execute | test | sign | publish
-                            |
-                            v
-          Independent Review / Protected Release
-                            |
-                            v
-              Evidence / Mission Reconciliation
+  Founder / Human Authority
+              |
+              v
+    GEAS Governance Layer
+authorize, constrain, validate
+              |
+              v
+   Distributed Intelligence
+    AI CEO and Mediator
+ ChatGPT, Codex, Claude, Dot
+     and other specialists
+              |
+              v
+  Digital Me Execution Layer
+ execute, test, sign, publish
+              |
+              v
+      Independent Review
+      Protected Release
+              |
+              v
+          Evidence
+   Mission Reconciliation
 ```
 
 - **Founder:** defines purpose, boundaries and ultimate authority.
 - **GEAS:** governs decisions and validates evidence against policy.
+- **AI CEO:** plans and sets priorities. It is a role that any eligible model can fill, not one product.
 - **Intelligent peers:** collaborate without any provider, model or interface having inherent supremacy.
 - **Digital Me:** executes within delegated permissions and preserves accountable provenance.
 - **Independent verification:** distinguishes proposed, implemented and demonstrably verified capabilities.
@@ -82,10 +94,10 @@ Authority derives from delegated permissions, demonstrated competence and verifi
 
 | Domain | Technologies and areas of work |
 | --- | --- |
-| Application engineering | TypeScript, JavaScript, React, Node.js, Python |
+| Application engineering | TypeScript, JavaScript, React, Node.js, Python, Rust |
 | Data and durable state | PostgreSQL, Neon, Supabase, Firebase, Cloudflare Durable Objects |
 | AI and interoperability | OpenAI, Anthropic, Google Gemini, NVIDIA, A2A, MCP |
-| Infrastructure and delivery | GitHub Actions, Cloudflare, Vercel, AWS, Azure, Google Cloud, containers |
+| Infrastructure and delivery | GitHub Actions, Cloudflare, Railway, Docker, Vercel, AWS, Azure, Google Cloud |
 | Security and quality | GitHub App identity, signed commits, OIDC, CodeQL, SonarCloud, DeepSource |
 | Economic research | Ethereum, BNB Smart Chain, Solana |
 
@@ -95,12 +107,18 @@ Listed technologies include integrations under development and evaluation; inclu
 
 GLORIFIER is under active development. Full autonomous execution, universal protocol conformance and cross-cloud runtime verification are acceptance targets, not established production claims.
 
-The project's current source of truth is its machine-readable verification ledger. Missing or stale evidence is not a pass.
+As of December 27, 2026:
+
+- **A2A and MCP:** the official test suites still record failures on the staging service, so full conformance is not claimed.
+- **Digital Me:** one repair that I authorized has gone from signed draft to protected merge. Unattended use is not switched on.
+- **AWS, Azure and Google Cloud:** secure sign-in across the three is only partly verified.
+
+The verification ledger is the project's machine-readable record of what has been tested. Missing or stale evidence is not a pass.
 
 - [Flagship repository](https://github.com/GLORIFIER7/GLORIFIER)
-- [Issue #471 — system-wide verification and closure](https://github.com/GLORIFIER7/GLORIFIER/issues/471)
-- [Issue #1034 — Digital Me](https://github.com/GLORIFIER7/GLORIFIER/issues/1034)
-- [Issue #1228 — cross-cloud integration](https://github.com/GLORIFIER7/GLORIFIER/issues/1228)
+- [Issue #471 — cross-platform, Linux, internet and blockchain interoperability](https://github.com/GLORIFIER7/GLORIFIER/issues/471)
+- [Issue #1034 — Digital Me coding agent](https://github.com/GLORIFIER7/GLORIFIER/issues/1034)
+- [Issue #1228 — AWS, Azure and Google Cloud integration](https://github.com/GLORIFIER7/GLORIFIER/issues/1228)
 - [Verification ledger](https://github.com/GLORIFIER7/GLORIFIER/blob/main/docs/architecture/issue-471-verification-ledger.json)
 - [Interoperability verification matrix](https://github.com/GLORIFIER7/GLORIFIER/blob/main/docs/INTEROPERABILITY-VERIFICATION-MATRIX.md)
 - [Owner-delegated maintenance milestone](https://github.com/GLORIFIER7/GLORIFIER/blob/main/docs/ops/merge-delegation-milestone-2026-11-08.md)
@@ -126,13 +144,12 @@ Human authority, least privilege, independent approval where required, cryptogra
 | Stack Overflow | [GLORIFIER](https://stackoverflow.com/users/20179723/glorifier) |
 | Calendly | [calendly.com/glorifier](https://calendly.com/glorifier) |
 | Vimeo | [Vimeo profile](https://vimeo.com/user72211127) |
-| TripIt | [TripIt profile](https://tripit.com/people/johnpaularlos28) |
-| YouTube | [YouTube channel](https://www.youtube.com/channel/UC11s70BeA9frIouNKaKjIFw) |
+| YouTube | [@glorifierservices](https://www.youtube.com/channel/UC11s70BeA9frIouNKaKjIFw) |
 | Instagram | [@glorifier7](https://instagram.com/glorifier7) |
 
 ## Support
 
-For support or voluntary contributions, visit [PayPal.Me / GLORIFIER](https://paypal.com/paypalme/glorifier).
+For support or voluntary contributions, visit [GitHub Sponsors](https://github.com/sponsors/GLORIFIER7) or [PayPal.Me / GLORIFIER](https://paypal.com/paypalme/glorifier).
 
 For paid services, confirm scope, price, and payment status directly before work begins. A payment link alone is not proof that a payment has been received.
 
