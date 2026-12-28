@@ -39,8 +39,8 @@ The Python and JavaScript SDKs share a [task format](https://github.com/GLORIFIE
 
 **[How should the SDK handle permissions for AI agent workflows?](https://github.com/GLORIFIER7/GLORIFIER7/discussions/10#discussioncomment-20842595)**
 
-An agent that can read a release checklist still needs separate permission to deploy. GLORIFIER’s [capability policy](https://github.com/GLORIFIER7/GLORIFIER/blob/8a4babcbcaca90f6f0113dd78a9f1b1ce681005f/src/lib/capability-authorization.ts#L10-L78) requires human approval for `deploy.production`. I’d tie that approval to the exact repository, commit and environment.
-An agent that can read a release checklist still needs separate permission to deploy. GLORIFIER’s capability policy requires human approval for `deploy.production`. Bind each approval to the exact repository, commit SHA, and target environment. If any of these change, invalidate the approval and require fresh human approval before deployment.
+An agent that can read a release checklist still needs separate permission to deploy. GLORIFIER’s [capability policy](https://github.com/GLORIFIER7/GLORIFIER/blob/8a4babcbcaca90f6f0113dd78a9f1b1ce681005f/src/lib/capability-authorization.ts#L10-L78) requires human approval for `deploy.production`. Bind each approval to the exact repository, commit SHA, and target environment. If any of these change, invalidate the approval and require fresh human approval before deployment.
+
 Questions from [Zernaeus](https://github.com/zernaeus) · [Ask an SDK question](https://github.com/GLORIFIER7/GLORIFIER7/discussions/new?category=q-a)
 
 ## What I'm building
