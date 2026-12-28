@@ -10,7 +10,7 @@ Founder · Developer · Entrepreneur · Advocate
 
 **Building the governed intelligence layer for AI-powered businesses.**
 
-[Website](https://glorifier.pages.dev/) · [Flagship Project](https://github.com/GLORIFIER7/GLORIFIER) · [Store](https://glorifier.pages.dev/store/) · [LinkedIn](https://www.linkedin.com/in/glorifier) · [Contact / Schedule](https://calendly.com/glorifier)
+[Website](https://glorifier.pages.dev/) · [Flagship Project](https://github.com/GLORIFIER7/GLORIFIER) · [Project status](#evidence-and-development-status) · [Store](https://glorifier.pages.dev/store/) · [LinkedIn](https://www.linkedin.com/in/glorifier) · [Contact / Schedule](https://calendly.com/glorifier)
 
 </div>
 
