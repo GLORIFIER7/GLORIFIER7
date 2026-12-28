@@ -144,7 +144,6 @@ Human authority, least privilege, independent approval where required, cryptogra
 | Stack Overflow | [GLORIFIER](https://stackoverflow.com/users/20179723/glorifier) |
 | Calendly | [calendly.com/glorifier](https://calendly.com/glorifier) |
 | Vimeo | [Vimeo profile](https://vimeo.com/user72211127) |
-| TripIt | [TripIt profile](https://tripit.com/people/johnpaularlos28) |
 | YouTube | [@glorifierservices](https://www.youtube.com/channel/UC11s70BeA9frIouNKaKjIFw) |
 | Instagram | [@glorifier7](https://instagram.com/glorifier7) |
 
